@@ -14,8 +14,9 @@ La máquina de Turing consta de un cabezal lector/escritor y una cinta infinita 
 
 • avanzar el cabezal lector/escritor hacia la derecha. 
 
-
+![](http://2.bp.blogspot.com/_izWQnT9_Yq4/TFzYnJtHwgI/AAAAAAAAAA8/arHKqhgYl58/s1600/Imagen1.png)
 Visualización de una máquina de Turing en la que se ve el cabezal y la cinta que se lee
+
 • avanzar el cabezal lector/escritor hacia la izquierda.
 
 El cómputo es determinado a partir de una tabla de estados de la forma:
