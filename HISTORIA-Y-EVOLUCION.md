@@ -1,0 +1,19 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Turing_Machine.png/300px-Turing_Machine.png)
+
+**Turing desarrolló este modelo, que podía describir el funcionamiento de los ordenadores, antes de que existiera la tecnología capaz de construirlos.**
+
+El 23 de junio de 1912 nacía en Londres Alan Mathison Turing, un matemático que ha  dejado una profunda huella en la historia de la computación y la inteligencia artificial. En 1936, público un artículo famoso sobre los números calculables, “On computable numbers, with an application to the Entscheidungs problem” y que puede considerarse el origen oficial de la informática teórica, publicado por la Sociedad Matemática de Londres en el que se estudiaba la cuestión planteada por David Hilbert sobre si las matemáticas son decidibles, es decir, si hay un método definido que pueda aplicarse a cualquier sentencia matemática y que nos diga si esa sentencia es cierta o no. Turing ideó un modelo formal de computador, la máquina de Turing, una entidad matemática abstracta que formalizo el concepto de algoritmo y resulto ser la precursora de las computadoras digitales. Con ayuda de su máquina, Turing pudo demostrar que existen problemas irresolubles tales que ninguna maquina será capaz de obtener su solución. 
+Este modelo está formado por un alfabeto de entrada y uno de salida, un símbolo especial llamado blanco (normalmente b, Δ o 0), un conjunto de estados finitos y un conjunto de transiciones entre dichos estados. Su funcionamiento se basa en una función de transición, que recibe un estado inicial y una cadena de caracteres (la cinta, la cual puede ser infinita) pertenecientes al alfabeto de entrada. La máquina va leyendo una celda de la cinta en cada paso, borrando el símbolo en el que se encuentra posicionado su cabezal y escribiendo un nuevo Símbolo perteneciente al alfabeto de salida, para luego desplazar el cabezal a la izquierda o a la derecha (solo una celda a la vez). Esto se repite según se indique en la función de transición, para finalmente detenerse en un estado final o de aceptación, representando así la salida.
+
+![](https://lh3.googleusercontent.com/j11IyVZckUfpL6YlSIzWRPjj9XhaxumzyL8s5i9xBehA3-ynDlatR26zW4YyzBebYDGnqXA0X50XCzoUfznpDN98Kpj7Ojq79PW7ihyhWNrwA8jZK7M8SYht3N7e_B3Y022AERofjzBJiAclVZI4phCp9Hsc1OMwy9_wR-HHgip8v3F5aLaoP6GH7xz9mtnrDVmWW1iq6Yjg2djoH1Tv7gI3mKBzSxqG2Wi4e_KpNKwvrPGikjqfKbbx-zqTvOSTClZY5LCY1tuCuoK8qxr5RQgyvsstyybiyEcb8LQXqtBq7xVVu6_iFjR3cZx3CvVy72Wqdxm174oj6haCeMbiP0PiUzNWSohGxa5jGugJ4pJNhiCtCj0t5flI_DuXct4CD6lJ5Y9uqVvLNy95S-HATMSm4b53bYWbsfD6XFYXFITcK1y6o3sUJR527HAH0FKkv1Ke2RtqPqVYDOXx7cMWLoY-Q2TjRdk5YZmJe-fSWZK0rQIF5qObSeQB2B4kOyPbvwPPkuXpOSZqNI2OiLqZ2flG_cUQEVW5kPsGRSpase8-HFj1HAdNYEgq64-ZLSH329T09cIh1hJKsrxTAbOKyis8r-2a1YuZ1B83_YlEH8M7GQBz=w972-h641-no)
+
+
+Turing es mundialmente conocido por cuatro hechos:
+-	Formalizó los conceptos de algoritmo y computación con su máquina de Turing
+-	Es considerado el padre de la inteligencia artificial
+-	Su participación en el equipo de criptoanálisis de la máquina de criptografía alemana Enigma fue clave
+-	Fue una víctima más de la mentalidad reaccionaria puritana del mundo anglosajón
+
+![](https://lh3.googleusercontent.com/5dBaRvY-pxWu98oaaPPBwRpgZdng3nQA-8_JBcoTK5sYOxweK39F307R5845QI7AtsEzrwTQzjpFTqPE89gkAJaT1Mi0VRcuUhink0bl7cr6Sc3yq7D5oprHW_1SgHOOhvnbpw0wLK2kgDITC9VsVP8v5jw6ZFryGeWIjN40c7D4cbxiHNAu6hdIg42CGjiKvQu1lm0A7vkKQDcErn7UPLMi1yLDhyOzxgX9FIQoPRwBGH4QJatOf1SJpDKBNceDLi32MKWffGtsmx8csF-ldwSGgK9JBdFC9kgd5Eq0JAlSm5MFJ-mvP2aQhRXx5JvQKstx1Xbo_s2cHKbnDxJdYfHYmqx7n1ysiqaNddW83iBKyjpR3bPlRCHKi5Ut87w58UZGS1OVJjC7wnoVXx45JpNFsUpNsf7Hm61HgHuNp8RXcZtHZjObFTIhinzbXV-VQoyWNq_M3IMsRyoOtds4ZgV0vc9Oux6tweJ5H9_lr963S6neVhWP5dG_M2w9opt9Wv0_m1DHhZJHkY9vYsA0oc0JKjIxeY7pcid-UAV1VA62He2najW1Q3DtLCbyO3MZkrw7Hu-ke6PaxXrkXOiXauJSCfnYlywr2cK_ly_zsUajkVDg=w437-h214-no)
+
+En las imágenes se muestra una Máquina Enigma (de la exposición QWERTY en MUNCYT Coruña) y La Bombe
