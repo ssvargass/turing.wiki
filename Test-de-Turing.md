@@ -1,0 +1,5 @@
+El test de Turing se basa en comprobar si un ordenador puede convencer de que es humano a un interrogador durante una conversación (suponiendo que el interrogador no sabe si está hablando con una persona o con un ordenador).
+
+![](https://lh3.googleusercontent.com/V8YMOMcFTBvCO3vpxG9B3EsRFykjvb_52GJRko_nChkzCq3E4L9y05-xxOw0sWwgUkcrfwDhzzNpv8Az_oQkSsac5byxmZEjEHv3AnQLxlrrcZ3nso88LejBMsG7F8Qmx_lEQDdjcnSK83Ua8tnoe94i3CPiT2_bpIMD4oIyo_55Y_mBJ48iEEB_wDVmPzzomrgOf6VwpkSmZvqvi_xlZI0wKG5z_bK4C8KLoooIZZeTCF9QgJvTZq6RkSoXksGqJ41Priwl8dqz5PKGXb7gFsod60vwKnV33V_TQydqe05Eb777HVXFbUjkKOa0Evxda5u101e9LtvI7eYHK8-3MZLFOG8_A-D-TBfoxbqCDUMzwWZsuWNJqUB41syTx5jLYLEKmW777MJlT_9JeQy-7QrGVV7asgrruu8tqRwqnAGJod-8xFGLBuVekFUak7Uu32gmc1j9g7Y3Ox373_EUlcr_LDQWPDrHxBfXAyPZd3nEJutu5ZchbS4tdJVgebIgsmKx8ono3SfagdfoQaoYIPDIkgSasnVWezFhc1OhNRiFUru-DrFKOWaXojJPEBguJHfYwWZK9V3udYIWp-ekR12_jHBraj0VgDeS9IZlzjp7sKYS=w496-h408-no)
+
+![](https://lh3.googleusercontent.com/-76VN-ev-HT8/WDTRF5VPqQI/AAAAAAAAE8A/XA6IXJ1mzz45XpGD3WFRlCvjTWwg6AXWACLcB/w328-h246-no/Picture4.png)
